@@ -1933,3 +1933,7 @@ timestamp,endpoint,status,response_time_ms
 2026-12-11T02:20:28.112975,/health,OK,136.2
 2026-12-11T02:20:28.112975,/docs,OK,124.7
 2026-12-11T02:20:28.112975,WebSocket,"ERROR(Handshake status 403 Forbidden -+-+- {'content-length': '0', 'content-type': 'text/plain', 'date': 'Fri, 11 Dec 2026 02:20:28 GMT', 'set-cookie': 'ARRAffinity=9dead3715cfabf4121227c7b50ed47ff10d83fa4ce409893ec6050f6aee91951;Path=/;HttpOnly;Secure;Domain=permitflow-ai-demo.azurewebsites.net; ARRAffinitySameSite=9dead3715cfabf4121227c7b50ed47ff10d83fa4ce409893ec6050f6aee91951;Path=/;HttpOnly;SameSite=None;Secure;Domain=permitflow-ai-demo.azurewebsites.net'} -+-+- None)",0.0
+2026-12-12T02:19:09.283333,/,OK,131.9
+2026-12-12T02:19:09.283333,/health,OK,119.7
+2026-12-12T02:19:09.283333,/docs,OK,114.2
+2026-12-12T02:19:09.283333,WebSocket,"ERROR(Handshake status 403 Forbidden -+-+- {'content-length': '0', 'content-type': 'text/plain', 'date': 'Sat, 12 Dec 2026 02:19:09 GMT', 'set-cookie': 'ARRAffinity=9dead3715cfabf4121227c7b50ed47ff10d83fa4ce409893ec6050f6aee91951;Path=/;HttpOnly;Secure;Domain=permitflow-ai-demo.azurewebsites.net; ARRAffinitySameSite=9dead3715cfabf4121227c7b50ed47ff10d83fa4ce409893ec6050f6aee91951;Path=/;HttpOnly;SameSite=None;Secure;Domain=permitflow-ai-demo.azurewebsites.net'} -+-+- None)",0.0
