@@ -3,12 +3,12 @@
 [1;33m🔍 Running smoke tests only (no deploy)...[0m
 [1;33mRunning smoke tests against https://permitflow-ai-demo.azurewebsites.net...[0m
 
-[0;32m[OK][0m    /                   → 200  (229.8 ms)
-[0;32m[OK][0m    /health             → 200  (138.7 ms)
+[0;32m[OK][0m    /                   → 200  (186.4 ms)
+[0;32m[OK][0m    /health             → 200  (228.4 ms)
                                Payload: {'status': 'ok'}
-[0;32m[OK][0m    /docs               → 200  (90.4 ms)
-[1;33m[INFO][0m    WebSocket connect   → wss://permitflow-ai-demo.azurewebsites.net/ws/flowbot?avatar=FlowBot&session=c85fd78d-0c65-4a01-81a1-c34ba78ff362
-[0;32m[OK][0m    Handshake           → 8290.7 ms
+[0;32m[OK][0m    /docs               → 200  (159.5 ms)
+[1;33m[INFO][0m    WebSocket connect   → wss://permitflow-ai-demo.azurewebsites.net/ws/flowbot?avatar=FlowBot&session=173e086d-c831-4675-bb84-bbe770a4efd4
+[0;32m[OK][0m    Handshake           → 429.3 ms
 [0;32m[OK][0m    TG1 start           → Hello! I'm FlowBot. How can I assist you today?
 [0;32m[OK][0m    Purpose reply       → 📍 Tollgate 1: Permit to Design
 
@@ -16,7 +16,7 @@ Great news! We’ll gather all the essential details about your project, includi
 [0;32m[OK][0m    Service name reply  → I'm here, but I didn't quite catch that. Could you rephrase? 
 
 Just kidding! I got it! So, the purpose is to speed up those tollgate approvals for project managers. That’s a fantastic goal! Let’s make sure we gather all the necessary details to help streamline that process. What specific features or requirements do you have in mind? 🚀
-[0;32m[OK][0m    Owner reply         → Got it! So the service name is PermitFlow. That sounds like a smooth and efficient way to handle the permit process! 🌊 What specific features or functionalities are you envisioning for PermitFlow? Let’s make sure it flows just right!
-[0;32m[OK][0m    Data class reply    → Got it! The owner is Bill Bettini. That’s great to know! 🎉 Having a clear point of contact is essential for smooth sailing. Is there anything specific you’d like to share about Bill’s vision for PermitFlow or any other details we should consider? Let’s keep the momentum going! 🚀
-[0;32m[OK][0m    TG2 SME review      → Got it! The data classification is non-private. That’s helpful to know! 📊 It sounds like we’re in the clear for sharing information. Is there anything else you’d like to add about the project, or any specific features you want to include in PermitFlow? Let’s keep the ideas flowing! 🚀
+[0;32m[OK][0m    Owner reply         → Got it! So the service name is PermitFlow. That’s a catchy name! 🌟 Now, let’s dive into the details. What specific features or requirements do you envision for PermitFlow to help expedite those tollgate approvals? I’m all ears!
+[0;32m[OK][0m    Data class reply    → Got it! The owner is Bill Bettini. That’s great to know! Now we’re getting somewhere. 🎉 What other details can you share about PermitFlow? Any specific features or requirements that Bill has in mind to help speed up those tollgate approvals? Let’s keep the momentum going! 🚀
+[0;32m[OK][0m    TG2 SME review      → Got it! The data classification for PermitFlow is non-private. That’s helpful information! 📊 Now, let’s keep building on this. Are there any other details or specific features that Bill would like to include to make PermitFlow even more effective in expediting those tollgate approvals? I’m ready to help! 🚀
 [0;31m[ERROR][0m    WebSocket test      → Connection timed out
